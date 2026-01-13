@@ -1,4 +1,4 @@
-package com.sb.SpringbootWeb1;
+package com.sb.SpringMVCDemo;
 
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpSession;

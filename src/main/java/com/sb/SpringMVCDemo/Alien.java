@@ -1,4 +1,4 @@
-package com.sb.SpringbootWeb1;
+package com.sb.SpringMVCDemo;
 
 public class Alien {
     private int id;
